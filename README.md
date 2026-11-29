@@ -44,7 +44,7 @@ npx skills add <owner>/<repo>
 
 ### `microsoft/playwright-cli`
 
-- [playwright-cli](https://github.com/microsoft/playwright-cli/blob/HEAD/skills/playwright-cli/SKILL.md) — Reproduce browser flows, inspect selectors, and exercise web app behavior with Playwright.
+- [playwright-cli](https://github.com/microsoft/playwright-cli/blob/HEAD/skills/playwright-cli/SKILL.md) — Reproduce browser flows, inspect selectors, and exercise web app behavior with Playwright. Requires `playwright-cli` from `@playwright/cli` or `npx playwright cli` with Playwright 1.59 or later installed in the project.
 
 ### `shadcn/ui`
 
