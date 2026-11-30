@@ -1,8 +1,8 @@
 # skills
 
-Reusable [Agent Skills](https://agentskills.io/home) I maintain and community skills I use and recommend.
+My personal collection of [Agent Skills](https://agentskills.io/home). This repo contains the skills I maintain and links to community skills I’ve bookmarked.
 
-## Original Skills
+## Skills I Maintain
 
 ```bash
 npx skills add zhangwanli09/skills
@@ -13,9 +13,9 @@ npx skills add zhangwanli09/skills
 - [codex-third-party-model](./skills/codex-third-party-model/SKILL.md) — Configure third-party model providers for Codex CLI through isolated profiles.
 - [agent-config-sync](./skills/agent-config-sync/SKILL.md) — Check and sync project instructions, skills, and MCP configuration across Codex, Claude Code, Cursor, Gemini CLI, GitHub Copilot, and OpenCode.
 
-## Community Skills
+## Curated Community Skills
 
-Install from a repository below with `npx skills add <owner>/<repo>`.
+Install community skills from their upstream repositories with `npx skills add <owner>/<repo>`.
 
 | Repository | Skills |
 | --- | --- |
@@ -32,4 +32,4 @@ Install from a repository below with `npx skills add <owner>/<repo>`.
 
 ## License
 
-MIT
+This repository is licensed under the [MIT License](./LICENSE).
