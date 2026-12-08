@@ -2,7 +2,7 @@
 
 My personal collection of [Agent Skills](https://agentskills.io/home) for development planning, monthly reporting, and coding agent setup, along with community skills I’ve bookmarked.
 
-## Quick Start
+## Installation
 
 Run this from your project directory with Node.js 22.20 or later.
 
@@ -10,13 +10,7 @@ Run this from your project directory with Node.js 22.20 or later.
 npx skills add zhangwanli09/skills
 ```
 
-Use `--skill` to select one skill by name.
-
-```bash
-npx skills add zhangwanli09/skills --skill codex-third-party-model
-```
-
-Installation defaults to the current project. Add `-g` to make skills available across your projects. For more options, see the [Skills CLI reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#skills-add).
+For more options, see the [Skills CLI reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#skills-add).
 
 ## Skills I Maintain
 
@@ -28,8 +22,6 @@ Installation defaults to the current project. Add `-g` to make skills available 
 | [agent-config-sync](./skills/agent-config-sync/SKILL.md) | Audit and sync project instructions, skills, and MCP configuration across Codex, Claude Code, Cursor, Gemini CLI, GitHub Copilot, and OpenCode. |
 
 ## Curated Community Skills
-
-Install a community skill from its upstream repository with `npx skills add <owner>/<repo> --skill <name>`.
 
 | Repository | Skills |
 | --- | --- |
