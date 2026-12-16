@@ -1,27 +1,26 @@
 # Agent Skills
 
-My personal collection of [Agent Skills](https://agentskills.io/home) for development planning, monthly reporting, and coding agent setup, along with community skills I’ve bookmarked.
+My [Agent Skills](https://agentskills.io/home) and community bookmarks.
 
 ## Installation
 
-Run this from your project directory with Node.js 22.20 or later.
+Run from your project directory with Node.js 22.20+.
 
 ```bash
 npx skills add zhangwanli09/skills
 ```
 
-For more options, see the [Skills CLI reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#skills-add).
+[More installation options](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#skills-add)
 
 ## Skills I Maintain
 
-| Skill | What it does |
-| --- | --- |
-| [dev-schedule](./skills/dev-schedule/SKILL.md) | Turn product requirements into a formatted Excel schedule with tasks and hour estimates based on the project’s code. |
-| [monthly-work-summary](./skills/monthly-work-summary/SKILL.md) | Turn your Git commits into a monthly report with project highlights and a self-assessment. Invoke manually with `/monthly-work-summary` where supported. |
-| [codex-third-party-model](./skills/codex-third-party-model/SKILL.md) | Set up third-party or self-hosted model providers in Codex CLI using isolated named profiles. |
-| [agent-config-sync](./skills/agent-config-sync/SKILL.md) | Audit and sync project instructions, skills, and MCP configuration across Codex, Claude Code, Cursor, Gemini CLI, GitHub Copilot, and OpenCode. |
+- [dev-schedule](./skills/dev-schedule/SKILL.md) builds an Excel schedule from requirements and code, with tasks and hour estimates.
+- [monthly-work-summary](./skills/monthly-work-summary/SKILL.md) drafts a monthly report from Git commits. Run `/monthly-work-summary` where supported.
+- [codex-third-party-model](./skills/codex-third-party-model/SKILL.md) configures third-party or self-hosted providers in named Codex CLI profiles.
+- [agent-config-sync](./skills/agent-config-sync/SKILL.md) audits and syncs project instructions, skills, and MCP settings across coding agents.
 
-## Curated Community Skills
+<details>
+<summary>Community Skills</summary>
 
 | Repository | Skills |
 | --- | --- |
@@ -37,6 +36,6 @@ For more options, see the [Skills CLI reference](https://github.com/vercel-labs/
 | vercel-labs/skills | [find-skills](https://github.com/vercel-labs/skills/blob/HEAD/skills/find-skills/SKILL.md) |
 | vercel/ai | [ai-sdk](https://github.com/vercel/ai/blob/HEAD/skills/ai-sdk/SKILL.md) |
 
-## License
+</details>
 
-This repository is licensed under the [MIT License](./LICENSE).
+[MIT License](./LICENSE)
