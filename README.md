@@ -2,20 +2,16 @@
 
 My [Agent Skills](https://agentskills.io/home) and community bookmarks.
 
-## Installation
+- [agent-config-sync](./skills/agent-config-sync/SKILL.md) audits and syncs instructions, skills, and MCP settings across coding agents.
+- [codex-third-party-model](./skills/codex-third-party-model/SKILL.md) sets up named Codex CLI profiles for third-party or self-hosted providers.
 
-Run from your project directory with Node.js 22.20+.
+## Install
+
+Run in your project directory with Node.js 22.20+.
 
 ```bash
 npx skills add zhangwanli09/skills
 ```
-
-[More installation options](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#skills-add)
-
-## Skills I Maintain
-
-- [codex-third-party-model](./skills/codex-third-party-model/SKILL.md) configures third-party or self-hosted providers in named Codex CLI profiles.
-- [agent-config-sync](./skills/agent-config-sync/SKILL.md) audits and syncs project instructions, skills, and MCP settings across coding agents.
 
 <details>
 <summary>Community Skills</summary>
@@ -39,4 +35,4 @@ npx skills add zhangwanli09/skills
 
 </details>
 
-[MIT License](./LICENSE)
+[Install options](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#skills-add) · [MIT License](./LICENSE)
