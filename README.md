@@ -14,8 +14,6 @@ npx skills add zhangwanli09/skills
 
 ## Skills I Maintain
 
-- [dev-schedule](./skills/dev-schedule/SKILL.md) builds an Excel schedule from requirements and code, with tasks and hour estimates.
-- [monthly-work-summary](./skills/monthly-work-summary/SKILL.md) drafts a monthly report from Git commits. Run `/monthly-work-summary` where supported.
 - [codex-third-party-model](./skills/codex-third-party-model/SKILL.md) configures third-party or self-hosted providers in named Codex CLI profiles.
 - [agent-config-sync](./skills/agent-config-sync/SKILL.md) audits and syncs project instructions, skills, and MCP settings across coding agents.
 
